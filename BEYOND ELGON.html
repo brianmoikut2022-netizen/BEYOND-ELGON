@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond Elgon - Kenyan Pride</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f0f0;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      border: none;
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .btn-black { background-color: #000000; }
+    .btn-red { background-color: #ff0000; }
+    .btn-green { background-color: #006400; }
+    .btn-white {
+      background-color: #ffffff;
+      color: #000000;
+      border: 2px solid #000000;
+    }
+
+    .explanation {
+      display: none;
+      margin-top: 20px;
+      padding: 20px;
+      background: #ffffff;
+      border-left: 5px solid #006400;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+
+    .explanation h2 {
+      color: #2e8b57;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Mt. Elgon Logo -->
+  <img src="mt-elgon-logo.png" alt="Mt. Elgon Logo" class="logo" />
+  <h1>Beyond Elgon 🇰🇪</h1>
+  <p>Click any button to learn more about Mt. Elgon's treasures</p>
+
+  <!-- Kenyan Flag Color Buttons -->
+  <button class="btn btn-black" onclick="showExplanation('culture')">Culture</button>
+  <button class="btn btn-red" onclick="showExplanation('geography')">Geography</button>
+  <button class="btn btn-green" onclick="showExplanation('wildlife')">Wildlife</button>
+  <button class="btn btn-white" onclick="showExplanation('community')">Community</button>
+  <button class="btn btn-black" onclick="showExplanation('socialHistory')">Social Life History</button>
+  <button class="btn btn-red" onclick="showExplanation('politicalHistory')">Political History</button>
+  <button class="btn btn-green" onclick="showExplanation('tribes')">Tribes Around Mt. Elgon</button>
+
+  <!-- Explanation Sections -->
+  <div id="culture" class="explanation">
+    <h2>Culture of Mt. Elgon</h2>
+    <p>
+      Mt. Elgon's cultural tapestry is woven with vibrant threads depicting the rich heritage of its indigenous communities, primarily the Sabaot and Bagisu tribes. Ceremonial dances and rites of passage like the Sabaot's circumcision ceremonies are still practiced today, preserving the oral traditions passed down through generations. These ceremonies are steeped in storytelling, song, and dance, reflecting the deep spiritual connection the indigenous people have to their ancestors and the land itself.
+    </p>
+  </div>
+
+  <div id="geography" class="explanation">
+    <h2>Geography of Mt. Elgon</h2>
+    <p>
+      Mt. Elgon is an extinct shield volcano straddling the Kenya-Uganda border. It features dramatic cliffs, lush forests, and vast moorlands. The mountain rises to over 4,300 meters, with peaks like Koitobos and caves such as Kitum and Chepnyal. Rivers like Suam and Turkwel originate here, supporting agriculture and biodiversity.
+    </p>
+  </div>
+
+  <div id="wildlife" class="explanation">
+    <h2>Wildlife Around Mt. Elgon</h2>
+    <p>
+      Mt. Elgon National Park shelters a variety of wildlife, including elephants known for mining salt from cave walls. You’ll also find buffaloes, leopards, hyraxes, and rare birds like the African crowned eagle. The forest canopy hosts monkeys and butterflies, while the lower slopes support antelope and reptiles.
+    </p>
+  </div>
+
+  <div id="community" class="explanation">
+    <h2>Community Life in Mt. Elgon</h2>
+    <p>
+      The people of Mt. Elgon are known for their resilience, hospitality, and deep connection to the land. Farming is central to life, with crops like maize, beans, and bananas grown on terraced hillsides. Local schools, churches, and markets form the backbone of social life.
+    </p>
+  </div>
+
+  <div id="socialHistory" class="explanation">
+    <h2>Social Life History of Mt. Elgon</h2>
+    <p>
+      Historically, the Sabaot and Bagisu communities practiced communal living, guided by elders and clan systems that emphasized unity, respect, and shared responsibility. Ceremonies such as initiation rites, marriage negotiations, and harvest festivals reinforced social bonds and passed down values.
+    </p>
+  </div>
+
+  <div id="politicalHistory" class="explanation">
+    <h2>Political History of Mt. Elgon</h2>
+    <p>
+      Mt. Elgon’s political journey reflects both struggle and empowerment. During colonial times, the region faced land alienation and limited representation. Post-independence, Mt. Elgon remained politically marginalized, but the 2010 Constitution brought devolution and new opportunities for local leadership.
+    </p>
+  </div>
+
+  <div id="tribes" class="explanation">
+    <h2>Tribes Around Mt. Elgon</h2>
+    <p>
+      Mt. Elgon is home to a vibrant mix of ethnic communities. The Sabaot, a sub-group of the Kalenjin, are indigenous to the Kenyan side and are known for their pastoral traditions, age-set systems, and spiritual connection to the land. Across the border in Uganda, the Bagisu (Bamasaba) share cultural ties with the Sabaot, especially through the Imbalu circumcision ritual. Other tribes such as the Bukusu, Teso, and Pokot also inhabit the region, contributing to its cultural diversity. These communities interact through shared markets, intermarriage, and cultural festivals, creating a dynamic and united social landscape. Despite differences in language and customs, the tribes of Mt. Elgon coexist peacefully and collaborate on farming, trade, and community development.
+    </p>
+  </div>
+
+  <!-- JavaScript to Show Explanation -->
+  <script>
+    function showExplanation(id) {
+      const explanations = document.querySelectorAll('.explanation');
+      explanations.forEach(ex => ex.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
